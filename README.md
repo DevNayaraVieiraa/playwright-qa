@@ -46,4 +46,4 @@ npm run report      # abre o relatório
 ```
 
 ---
-Feito por **Nayara Vieira** · [Portfólio](https://nayara-vieira-qa.netlify.app) · [LinkedIn](https://www.linkedin.com/in/nayaravieira-pcd)
+Feito por **Nayara Vieira** · [Portfólio](https://portfolio-nayara-gamma.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/nayaravieira-pcd)
